@@ -1,5 +1,6 @@
 # 使用示例
 
+逐条语法和用例见[语句手册](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Statement-Reference)。
 ## 常用命令
 
 在目标项目中打开 Codex，按需要调用下列命令。带 `no-save` 的设计在回复中展示草案。

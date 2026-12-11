@@ -1,5 +1,6 @@
 # 设计语言与验收
 
+逐条语法和用例见[语句手册](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Statement-Reference)。
 详细设计按可验收的变更划分小节。每节写清需求、改动位置、行为、目标语言源码骨架和验收案例。生成代码时优先复用项目已有的类型、接口和组件。
 
 ## 行为伪代码
