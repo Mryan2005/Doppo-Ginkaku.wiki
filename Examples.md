@@ -21,7 +21,7 @@
 先用 `/wish no-save` 澄清使用者、要筛选的字段和结果。进入 `/design` 时，将界面、行为与验收写在同一个设计小节。
 
 ```ui
-<表单 关联的函数="filter_orders" 传输到的位置="/orders" 位于相对x为1px，相对y为1px地方>
+<表单 在[相对 x为1px，y为1px] [提交时调用 filter_orders，传输到 /orders] [order-form]>
     <标签 对应控件="order-query">订单编号</标签>
     <输入框 标识="order-query" 名称="query" 类型="搜索">
     <按钮 类型="提交">筛选</按钮>
