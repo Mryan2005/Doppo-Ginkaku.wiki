@@ -6,7 +6,7 @@ Software Development Framework 是一套 Codex Skills，用于把需求细化成
 | --- | --- |
 | [快速开始](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Getting-Started) | 安装 Skill、了解使用门槛，以及从愿望推进到开发。 |
 | [使用示例](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Examples) | 查阅常用命令、订单筛选的设计与验收、Agent 规则写法。 |
-| [插件测试案例](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Plugin-Test-Cases) | 验证伪代码、项目源码、测试用例、测试代码、SQL 伪代码、类、文本 UML、P/V 互斥逻辑和界面设计伪代码的生成结果。 |
+| [插件测试案例](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Plugin-Test-Cases) | 查阅项目的原始需求，以及伪代码、源码、测试、SQL、类、文本 UML、P/V 和界面设计的生成要求。 |
 | [语句手册](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Statement-Reference) | 逐条查询 P/V、SQL、界面、行为和验收语句。 |
 | [设计语言与验收](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Design-Language) | 编写行为伪代码、低代码界面、数据库操作、互斥逻辑和测试。 |
 | [独立审查与 Agent 规则](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Review-and-Agent-Rules) | 运行保存前审查、理解隔离方式，并维护项目级 Agent 规则。 |
