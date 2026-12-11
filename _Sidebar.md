@@ -3,6 +3,7 @@
 - [首页](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Home)
 - [快速开始](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Getting-Started)
 - [使用示例](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Examples)
+- [插件测试案例](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Plugin-Test-Cases)
 - [语句手册](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Statement-Reference)
 - [设计语言与验收](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Design-Language)
 - [独立审查与 Agent 规则](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Review-and-Agent-Rules)
