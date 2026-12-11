@@ -28,7 +28,7 @@ def reserve(stock, qty):
 
 ```ui
 <区域 布局="相对">
-    <表单 在[相对 x为1px，y为1px] [提交时调用 filter_orders，传输到 /orders，提交方式 get] [order-form]>
+    <表单 在相对 x为1px，y为1px 提交时调用 filter_orders，传输到 /orders，提交方式 get 绑定样式 order-form>
         <标签 对应控件="query">订单编号</标签>
         <输入框 标识="query" 名称="query" 类型="搜索">
         <按钮 类型="提交">筛选</按钮>
