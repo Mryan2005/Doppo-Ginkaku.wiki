@@ -85,4 +85,4 @@ test permit_is_released_after_error:
         验证原异常得到传播，第二个执行者在测试超时前进入。
 ```
 
-语法检查验证操作名称、参数形式和结构。临界区是否互斥、异常后能否继续以及事务是否回滚，通过目标项目的实际测试确认。[Framework 信号量语义](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/software-development-framework/references/design-semaphore.md) · [Python 信号量参考](https://docs.python.org/3/library/threading.html#semaphore-objects)
+语法检查验证操作名称、参数形式和结构。临界区是否互斥、异常后能否继续以及事务是否回滚，通过目标项目的实际测试确认。[Framework 信号量语义](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/plugins/software-development-framework/skills/software-development-framework/references/design-semaphore.md) · [Python 信号量参考](https://docs.python.org/3/library/threading.html#semaphore-objects)

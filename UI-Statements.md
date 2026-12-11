@@ -86,4 +86,4 @@
 </页面>
 ```
 
-保存检查覆盖当前标签集合、闭合、重复 ID、定位参照与事件引用格式。实际视觉效果、键盘顺序和事件绑定通过目标界面验收。[Framework 界面规范](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/software-development-framework/references/design-ui.md) · [HTML 元素表](https://html.spec.whatwg.org/multipage/indices.html#elements-3) · [CSS 定位](https://www.w3.org/TR/css-position-3/)
+保存检查覆盖当前标签集合、闭合、重复 ID、定位参照与事件引用格式。实际视觉效果、键盘顺序和事件绑定通过目标界面验收。[Framework 界面规范](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/plugins/software-development-framework/skills/software-development-framework/references/design-ui.md) · [HTML 元素表](https://html.spec.whatwg.org/multipage/indices.html#elements-3) · [CSS 定位](https://www.w3.org/TR/css-position-3/)

@@ -2,16 +2,14 @@
 
 ## 安装
 
-把两个 Skill 完整复制到目标项目，保留各自目录中的 `SKILL.md` 与支持文件。在目标项目中打开 Codex。
+注册仓库市场并安装插件，然后在目标项目中打开 Codex。
 
 ```sh
-git clone https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework.git
-mkdir -p /path/to/project/.agents/skills
-cd GPT-Skill-Software-Development-Framework
-cp -R software-development-framework agent-rules /path/to/project/.agents/skills/
+codex plugin marketplace add Mryan2005/GPT-Skill-Software-Development-Framework --ref main
+codex plugin add software-development-framework@mryan2005-framework
 ```
 
-`software-development-framework` 负责开发工作流，`agent-rules` 负责制定和维护项目 Agent 的规则。保存详细设计时需要 Python 3、Codex CLI 和可用的审查登录。SQL 检查还需要安装仓库声明的解析依赖。[安装与维护说明](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework#安装) · [审查前置条件](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Review-and-Agent-Rules)
+`software-development-framework` 负责开发工作流，`agent-rules` 负责制定和维护项目 Agent 的规则。保存详细设计时需要 Python 3.10 或以上、Codex CLI 和可用的审查登录。SQL 检查还需要安装仓库声明的解析依赖。[安装与维护说明](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework#安装) · [审查前置条件](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Review-and-Agent-Rules)
 
 ## 使用门槛
 
@@ -45,4 +43,8 @@ cp -R software-development-framework agent-rules /path/to/project/.agents/skills
 2. 用 `$software-development-framework /design 细化订单筛选的界面、提交和错误处理` 形成详细设计。需要评审时，使用 `/design review`。
 3. 依据项目审批规则确认设计后，使用 `$software-development-framework /dev 按已确认的订单筛选设计实现并验收`。记录所使用的设计小节、运行的检查和结果。
 
-源码骨架优先使用项目指定的原型目录。缺少该目录时，设计稿用代码块展示；`no-save` 则在回复中展示。发布和部署仍按当前请求与项目授权执行。[完整入口与工作流规则](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/software-development-framework/SKILL.md)
+源码骨架优先使用项目指定的原型目录。缺少该目录时，设计稿用代码块展示；`no-save` 则在回复中展示。发布和部署仍按当前请求与项目授权执行。[完整入口与工作流规则](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/plugins/software-development-framework/skills/software-development-framework/SKILL.md)
+
+## 多轮需求与反馈
+
+普通模式将已确认的原句、范围和例外记入项目外的本地清单。`/design` 继承 `/wish` 清单，交付前核对需求、设计和验收的对应关系。`no-save` 将完整清单附在回复中。用「报告插件问题」生成可复制的草稿，由你在 GitHub 提交。[Issue 表单](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/issues/new/choose)

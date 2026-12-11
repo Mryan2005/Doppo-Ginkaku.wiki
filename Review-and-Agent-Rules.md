@@ -23,7 +23,7 @@ python3 -m pip install -r "$skill_dir/scripts/requirements-sql.txt"
 | `fail` · 退出码 1 | 根据行号修正，改稿后重新送审。 |
 | `blocked` · 退出码 2 | 处理登录、解析器、超时或结果核验问题。保留此前已保存版本。 |
 
-语法通过和业务验收是两项记录。用项目原生工具验证生成的目标语言代码，再通过实际入口执行验收。诊断语法时可以直接运行 `check_design_syntax.py`；保存使用独立审查入口。[审查实现与环境要求](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/software-development-framework/references/syntax-review.md)
+语法通过和业务验收是两项记录。用项目原生工具验证生成的目标语言代码，再通过实际入口执行验收。诊断语法时可以直接运行 `check_design_syntax.py`；保存使用独立审查入口。[审查实现与环境要求](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/plugins/software-development-framework/skills/software-development-framework/references/syntax-review.md)
 
 ## 项目级 Agent 规则
 
@@ -31,4 +31,8 @@ python3 -m pip install -r "$skill_dir/scripts/requirements-sql.txt"
 
 > `$agent-rules` 给所有项目 Agent 加一条规则：修改 API 路由后运行 API 测试，在交接中记录命令、结果或阻塞原因。
 
-项目通用规则放在根目录生效的 `AGENTS.md` 或 `AGENTS.override.md`，目录专属规则放在对应目录，角色专属规则放在该角色配置中。规则发布后核对实际加载路径。独立审查 Agent 使用自己的配置和隔离会话；明确适用于它的静态规则由专属配置承载。[Agent 规则 Skill](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/agent-rules/SKILL.md) · [Codex 规则加载指南](https://developers.openai.com/codex/guides/agents-md)
+项目通用规则放在根目录生效的 `AGENTS.md` 或 `AGENTS.override.md`，目录专属规则放在对应目录，角色专属规则放在该角色配置中。规则发布后核对实际加载路径。独立审查 Agent 使用自己的配置和隔离会话；明确适用于它的静态规则由专属配置承载。[Agent 规则 Skill](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/plugins/software-development-framework/skills/agent-rules/SKILL.md) · [Codex 规则加载指南](https://developers.openai.com/codex/guides/agents-md)
+
+## 需求覆盖与独立逻辑审查
+
+`/wish` 和 `/design` 按任务恢复确认记录，把每条要求关联到设计小节和验收用例。独立逻辑审查使用另一套临时配置，沿成功、失败、重试和竞争路径核对设计。两项审查和需求覆盖都通过后再保存。相关内容或依据发生变化时重新核对。

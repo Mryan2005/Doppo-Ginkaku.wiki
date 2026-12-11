@@ -20,7 +20,7 @@ def reserve(stock, qty):
 
 简写引入必须能在目标环境中唯一解析。同名时可以指定来源。用 `goto invalid` 或「跳到 invalid」进入同一函数的共用处理段，用 `label invalid:` 声明目标。跳转不能进入其他块、跨过后续仍需使用的变量初始化，或跨越事务和并发块。
 
-`with ...transaction() as tx:` 定义提交与回滚边界。`with parallel() as group:` 定义独立只读任务和汇合点。生成源码时要保持设计中的失败与状态变更语义。[行为语法与源码骨架](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/software-development-framework/references/design-pseudocode.md)
+`with ...transaction() as tx:` 定义提交与回滚边界。`with parallel() as group:` 定义独立只读任务和汇合点。生成源码时要保持设计中的失败与状态变更语义。[行为语法与源码骨架](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/plugins/software-development-framework/skills/software-development-framework/references/design-pseudocode.md)
 
 ## 低代码界面
 
@@ -37,7 +37,7 @@ def reserve(stock, qty):
 </区域>
 ```
 
-`关联的函数` 引用行为伪代码，`传输到的位置` 对应表单 `action`。空引号可作为中文草案占位。事件绑定、是否阻止表单默认提交、校验和失败处理按行为伪代码落地至项目的 JavaScript 或组件代码。[界面语句、布局与事件](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/software-development-framework/references/design-ui.md)
+`关联的函数` 引用行为伪代码，`传输到的位置` 对应表单 `action`。空引号可作为中文草案占位。事件绑定、是否阻止表单默认提交、校验和失败处理按行为伪代码落地至项目的 JavaScript 或组件代码。[界面语句、布局与事件](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/plugins/software-development-framework/skills/software-development-framework/references/design-ui.md)
 
 ## SQL 与中文类 SQL
 
@@ -52,7 +52,7 @@ def reserve(stock, qty):
 删除 order_items 条件 id = :item_id
 ```
 
-亦可在行为伪代码中单行使用 `SQL[postgres] ...` 或 `类SQL[postgres] ...`。保存前解析语句，数据库的实际约束、级联范围和迁移结果在隔离测试中验证。[SQL 方言与检查规则](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/software-development-framework/references/design-sql.md)
+亦可在行为伪代码中单行使用 `SQL[postgres] ...` 或 `类SQL[postgres] ...`。保存前解析语句，数据库的实际约束、级联范围和迁移结果在隔离测试中验证。[SQL 方言与检查规则](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/plugins/software-development-framework/skills/software-development-framework/references/design-sql.md)
 
 ## 信号量互斥与验收
 
@@ -75,4 +75,8 @@ test exception_releases_permit:
         验证原异常为 RuntimeError，第二个线程能在测试超时前进入。
 ```
 
-`test` 用例按准备、执行、验证编排。准备可省略，执行和验证必填，验证至少有一条断言。开发阶段以同一用例标识映射到项目测试，记录真实运行结果。[信号量与并发验收](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/software-development-framework/references/design-semaphore.md) · [测试语法与源码映射](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/software-development-framework/references/design-acceptance.md)
+`test` 用例按准备、执行、验证编排。准备可省略，执行和验证必填，验证至少有一条断言。开发阶段以同一用例标识映射到项目测试，记录真实运行结果。[信号量与并发验收](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/plugins/software-development-framework/skills/software-development-framework/references/design-semaphore.md) · [测试语法与源码映射](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/plugins/software-development-framework/skills/software-development-framework/references/design-acceptance.md)
+
+## 文本 UML
+
+用类风格声明参与者、系统和用例。模型使用 Markdown 的纯文本 `uml` 围栏保存。[UML 语句和示例](UML-Statements)

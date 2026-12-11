@@ -24,3 +24,7 @@
 详细设计在保存前用 `--require-tests` 检查验收结构，并提交独立语法审查。原生 Python、HTML、CSS 与数据库方言的完整语言参考，见各主题页的标准或官方文档。
 
 工作流入口、组合用法和完整例子见[快速开始](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Getting-Started)、[使用示例](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Examples)和[审查流程](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Review-and-Agent-Rules)。
+
+## 文本 UML
+
+[UML 角色、系统边界与用例](UML-Statements)覆盖 `Actor`、`System`、`UseCase`，以及参与、属于、包含和扩展关系。

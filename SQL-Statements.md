@@ -97,4 +97,4 @@ test deletes_only_child_rows_of_selected_order:
         验证结果为空，且订单 2 的明细仍然存在。
 ```
 
-保存前的检查负责解析 SQL。目标表结构、约束生效、迁移权限、实际级联影响和回滚分别用项目证据验证。独立 SQL 稿可用 `review_design_syntax.py --format sql --dialect postgres -` 审查。[Framework 的 SQL 检查](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/software-development-framework/references/design-sql.md) · [PostgreSQL SQL 命令](https://www.postgresql.org/docs/current/sql-commands.html) · [SQLite 外键动作](https://www.sqlite.org/foreignkeys.html)
+保存前的检查负责解析 SQL。目标表结构、约束生效、迁移权限、实际级联影响和回滚分别用项目证据验证。独立 SQL 稿可用 `review_design_syntax.py --format sql --dialect postgres -` 审查。[Framework 的 SQL 检查](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/plugins/software-development-framework/skills/software-development-framework/references/design-sql.md) · [PostgreSQL SQL 命令](https://www.postgresql.org/docs/current/sql-commands.html) · [SQLite 外键动作](https://www.sqlite.org/foreignkeys.html)

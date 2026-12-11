@@ -37,4 +37,4 @@ test saves_committed_order:
 
 也可把 `SQL[postgres]`、`类SQL[postgres]`、`P(sem)` 和其他行为语句写进对应阶段。例如，准备隔离的数据，执行删除，验证级联后的记录；或先让一个线程取得信号量，再验证竞争线程只有在归还许可后进入。[SQL 示例](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/SQL-Statements) · [P/V 验收示例](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Synchronization-Statements)
 
-语法检查用 `--require-tests` 要求候审详细设计至少包含一个用例，检查阶段顺序、断言和重复标识。生成目标语言测试时，如有未完成的骨架，应明确标记待实现。开发完成后通过项目支持的入口运行并附上证据。[Framework 验收规范](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/software-development-framework/references/design-acceptance.md)
+语法检查用 `--require-tests` 要求候审详细设计至少包含一个用例，检查阶段顺序、断言和重复标识。生成目标语言测试时，如有未完成的骨架，应明确标记待实现。开发完成后通过项目支持的入口运行并附上证据。[Framework 验收规范](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/plugins/software-development-framework/skills/software-development-framework/references/design-acceptance.md)
