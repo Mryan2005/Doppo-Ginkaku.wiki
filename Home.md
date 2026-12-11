@@ -1,1 +1,13 @@
-Welcome to the GPT-Skill-Software-Development-Framework wiki!
+# Software Development Framework
+
+Software Development Framework 是一套 Codex Skills，用于把需求细化成可评审的设计、目标语言源码骨架和可执行的验收测试，再按项目约定开发、验证和交付。
+
+| 入口 | 适合什么时候查看 |
+| --- | --- |
+| [快速开始](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Getting-Started) | 安装 Skill、了解使用门槛，以及从愿望推进到开发。 |
+| [设计语言与验收](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Design-Language) | 编写行为伪代码、低代码界面、数据库操作、互斥逻辑和测试。 |
+| [独立审查与 Agent 规则](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Review-and-Agent-Rules) | 运行保存前审查、理解隔离方式，并维护项目级 Agent 规则。 |
+
+第一次试用时，在项目中输入 `$software-development-framework /wish no-save 我想在订单列表加个筛选栏`。Codex 会澄清场景，并在信息足够时展示界面、行为和验收草案。带 `no-save` 的流程保持只读。
+
+仓库中的 Skill 和参考文档定义实际行为。本 Wiki 提供使用路线、配对示例与参考入口。[仓库主页](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework) · [AGPL-3.0-only 许可证](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/LICENSE)

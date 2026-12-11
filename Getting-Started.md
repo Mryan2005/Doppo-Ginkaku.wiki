@@ -1,0 +1,48 @@
+# 快速开始
+
+## 安装
+
+把两个 Skill 完整复制到目标项目，保留各自目录中的 `SKILL.md` 与支持文件。在目标项目中打开 Codex。
+
+```sh
+git clone https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework.git
+mkdir -p /path/to/project/.agents/skills
+cd GPT-Skill-Software-Development-Framework
+cp -R software-development-framework agent-rules /path/to/project/.agents/skills/
+```
+
+`software-development-framework` 负责开发工作流，`agent-rules` 负责制定和维护项目 Agent 的规则。保存详细设计时需要 Python 3、Codex CLI 和可用的审查登录。SQL 检查还需要安装仓库声明的解析依赖。[安装与维护说明](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework#安装) · [审查前置条件](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Review-and-Agent-Rules)
+
+## 使用门槛
+
+| 基础 | 在 Framework 中的用途 |
+| --- | --- |
+| UML 用例图 | 定清参与者、用例和系统边界，理解关联、包含和扩展。 |
+| C 的 `goto` | 跟踪函数内的标签、跳转、错误处理与清理路径。 |
+| Python | 读写采用缩进、函数、分支、异常和 `with` 的伪代码。 |
+| Java 的类设计 | 拆分接口、对象职责、状态归属和依赖。 |
+| SQL 与关系数据库 | 设计增删改查、建表、主外键、事务与级联。 |
+| 操作系统 P/V | 使用信号量保护临界区，核对异常路径是否释放许可。 |
+
+## 工作流
+
+在提示词中显式调用 `$software-development-framework`，然后写下所需入口或用自然语言描述操作。简单修复可以直接进入开发。
+
+| 入口 | 交付 |
+| --- | --- |
+| `/init` | 核对项目规则、运行入口、测试及发布路径。 |
+| `/wish` | 澄清使用场景和验收条件。界面愿望可以先做低代码界面草案。 |
+| `/design`、`/design review` | 形成或评审详细设计，核对伪代码、目标语言骨架与验收案例。 |
+| `/approve <需求或设计>` | 按项目约定记录用户明确批准的范围和设计修订。 |
+| `/dev <范围>`、`/preview <功能>` | 实现并验收指定范围，或用现有实现展示功能。 |
+| `/status`、`/resume` | 核对进度、验证依据、阻塞与下一步。 |
+| `/version`、`/version plan`、`/version goal` | 查阅或按明确指令调整版本规划和交付目标。 |
+| `/release <版本>` | 核对发布授权与验收证据，按项目路径发布并确认结果。 |
+
+从一个具体改动开始：
+
+1. 用 `$software-development-framework /wish no-save 我想在订单列表加个筛选栏` 明确用户操作和预期结果。
+2. 用 `$software-development-framework /design 细化订单筛选的界面、提交和错误处理` 形成详细设计。需要评审时，使用 `/design review`。
+3. 依据项目审批规则确认设计后，使用 `$software-development-framework /dev 按已确认的订单筛选设计实现并验收`。记录所使用的设计小节、运行的检查和结果。
+
+源码骨架优先使用项目指定的原型目录。缺少该目录时，设计稿用代码块展示；`no-save` 则在回复中展示。发布和部署仍按当前请求与项目授权执行。[完整入口与工作流规则](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/software-development-framework/SKILL.md)
