@@ -20,6 +20,19 @@ $project-map no-save 追踪保存订单经过的 API、业务步骤、表和底�
 
 默认导出到本机 Codex 状态目录，按项目根路径隔离。也可指定 HTML 输出位置。实时预览只监听本机，关闭服务后，可继续使用已导出的快照。`no-save` 只在回复中展示分析。
 
+## 在开发过程中使用地图
+
+不用先打开网页。Framework 在各阶段按当前项目和任务抽取必要的证据。
+
+| 阶段 | 查看什么 |
+| --- | --- |
+| `/wish` | 项目做什么，用户说的功能在哪个入口，已有行为和想改变的结果有哪些差异。 |
+| `/design` | 每条需求涉及的模块、可复用实现、调用方、数据读写、失败路径和回归测试。 |
+| `/dev` | 动手前核对源码版本和真实调用位置。若新增调用方或契约已变，先查清影响。Quick 读取摘要。 |
+| [`/verify`](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Verification-and-Evaluation) | 从最终差异回查受影响入口，检查候选测试是否真的覆盖原要求。 |
+
+愿望清单可另存地图版本。详细设计把版本和代码依据一起交接，修改前重新核对。指纹覆盖可识别的源码、清单及明确指定的额外配置。实现后取新版本用于验收。Python 可以追踪调用，其他语言按支持范围补充表、句柄或文件位置，动态注册和未识别的语言需结合源码与测试确认。[分阶段读取方法](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/plugins/software-development-framework/skills/software-development-framework/references/project-context.md)
+
 ## 快速了解
 
 点击地图顶部的「快速了解」，进入独立子页面。页面上方概括项目用途，左侧列出可选问题，右侧给出当前问题的简答、建议阅读顺序和每个位置值得核对的内容。从搜索结果中点「导读」也会进入对应问题。
