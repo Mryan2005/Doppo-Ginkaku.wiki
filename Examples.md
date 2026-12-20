@@ -12,6 +12,9 @@
 | `$software-development-framework /design no-save 细化订单提交的事务与错误路径` | 在回复中展示设计伪代码、目标语言源码骨架和验收案例。 |
 | `$software-development-framework /design review 检查报表接口方案` | 核对接口、兼容性及验证路径。 |
 | `$software-development-framework /design 细化订单筛选界面和提交行为` | 给出界面语句、相对或绝对布局、事件引用和交互验收。 |
+| `/dev quick 修复按钮文字` | 修改后核对目标按钮的实际文案。 |
+| `/dev standard 增加词典收藏功能` | 明确使用场景和验收条件，设计并实现，再做独立验收。 |
+| `/dev rigorous 重构整个订单支付系统` | 完整设计、多代理审查、开发、隐藏测试和独立验收。 |
 | `$software-development-framework /dev 实现并验证已确认的时区筛选需求` | 在指定范围内完成开发和验收。 |
 | `$software-development-framework /resume` | 核对当前进度、证据和续接位置。 |
 | `$software-development-framework /release v1.2.0` | 按项目的发布流程处理指定版本并验证结果。 |

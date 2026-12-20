@@ -5,6 +5,7 @@ Software Development Framework 是一套 Codex Skills，用于把需求细化成
 | 入口 | 适合什么时候查看 |
 | --- | --- |
 | [快速开始](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Getting-Started) | 安装 Skill、了解使用门槛，以及从愿望推进到开发。 |
+| [三级自动开发](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Development-Modes) | 了解自然语言选档、手动指定和各模式的验证要求。 |
 | [项目三维架构](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Project-Map) | 探索 API、外部句柄接口、业务流程、SQL 表结构和包依赖。 |
 | [使用示例](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Examples) | 查阅常用命令、订单筛选的设计与验收、Agent 规则写法。 |
 | [插件测试案例](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Plugin-Test-Cases) | 查阅项目的原始需求，以及伪代码、源码、测试、SQL、类、文本 UML、P/V 和界面设计的生成要求。 |

@@ -24,7 +24,7 @@ codex plugin add software-development-framework@mryan2005-framework
 
 ## 工作流
 
-在提示词中显式调用 `$software-development-framework`，然后写下所需入口或用自然语言描述操作。简单修复可以直接进入开发。
+启用 `$software-development-framework` 后可以直接用自然语言要求修改。Framework 根据影响范围、风险和复杂度[自动选择开发模式](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Development-Modes)。需要固定本轮流程时，用 `/dev quick`、`/dev standard` 或 `/dev rigorous` 后接任务。
 
 | 入口 | 交付 |
 | --- | --- |
@@ -32,7 +32,7 @@ codex plugin add software-development-framework@mryan2005-framework
 | `/wish` | 澄清使用场景和验收条件。界面愿望可以先做低代码界面草案。 |
 | `/design`、`/design review` | 形成或评审详细设计，核对伪代码、目标语言骨架与验收案例。 |
 | `/approve <需求或设计>` | 按项目约定记录用户明确批准的范围和设计修订。 |
-| `/dev <范围>`、`/preview <功能>` | 实现并验收指定范围，或用现有实现展示功能。 |
+| `/dev [模式] <任务>`、`/preview <功能>` | 省略模式时自动选择。预览只展示现有实现。 |
 | `/status`、`/resume` | 核对进度、验证依据、阻塞与下一步。 |
 | `/version`、`/version plan`、`/version goal` | 查阅或按明确指令调整版本规划和交付目标。 |
 | `/release <版本>` | 核对发布授权与验收证据，按项目路径发布并确认结果。 |
