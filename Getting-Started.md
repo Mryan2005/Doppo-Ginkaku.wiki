@@ -9,7 +9,7 @@ codex plugin marketplace add Mryan2005/GPT-Skill-Software-Development-Framework 
 codex plugin add software-development-framework@mryan2005-framework
 ```
 
-`software-development-framework` 负责开发工作流，`agent-rules` 负责制定和维护项目 Agent 的规则。保存详细设计时需要 Python 3.10 或以上、Codex CLI 和可用的审查登录。SQL 检查还需要安装仓库声明的解析依赖。[安装与维护说明](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework#安装) · [审查前置条件](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Review-and-Agent-Rules)
+`software-development-framework` 负责开发工作流，`agent-rules` 负责制定和维护项目 Agent 的规则。`theme-design` 设置项目主题，`project-map` 生成[项目三维架构](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Project-Map)。保存详细设计时需要 Python 3.10 或以上、Codex CLI 和可用的审查登录。SQL 检查还需要安装仓库声明的解析依赖。[安装与维护说明](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework#安装) · [审查前置条件](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Review-and-Agent-Rules)
 
 ## 使用门槛
 
@@ -47,4 +47,4 @@ codex plugin add software-development-framework@mryan2005-framework
 
 ## 多轮需求与反馈
 
-普通模式将已确认的原句、范围和例外记入项目外的本地清单。`/design` 继承 `/wish` 清单，交付前核对需求、设计和验收的对应关系。`no-save` 将完整清单附在回复中。用「报告插件问题」生成可复制的草稿，由你在 GitHub 提交。[Issue 表单](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/issues/new/choose)
+普通模式将已确认的原句、范围和例外记入项目外的本地清单。`/design` 继承 `/wish` 清单，交付前核对需求、设计和验收的对应关系。`no-save` 将完整清单附在回复中。用「报告SoftwareDevelopmentFramework插件问题」生成可复制的草稿，由你在 GitHub 提交。[Issue 表单](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/issues/new/choose)
