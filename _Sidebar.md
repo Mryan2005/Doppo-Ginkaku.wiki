@@ -5,6 +5,7 @@
 - [三级自动开发](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Development-Modes)
 - [Framework Approvals](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Framework-Approvals)
 - [完成核验与准确率评估](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Verification-and-Evaluation)
+- [项目开发经验](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Development-Experience)
 - [项目三维架构](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Project-Map)
 - [使用示例](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Examples)
 - [插件测试案例](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Plugin-Test-Cases)

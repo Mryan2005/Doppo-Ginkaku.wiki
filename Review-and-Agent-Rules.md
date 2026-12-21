@@ -4,6 +4,8 @@
 
 详细设计中的 `pseudocode`、`ui`、SQL、验收用例和源码骨架先过确定性语法检查，再交给独立 Agent 复核。每次复核使用新的临时 Codex 会话，关闭历史保存和记忆读写。它收到候审原文、检查参数和机器结果。起草会话负责修稿和保存。
 
+[开发经验](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Development-Experience)只供设计者和协调者使用。评审、隐藏测试与开发交接只接收本轮所需材料。历史记录、评分和本地经验库都留在评审环境之外，评审意见也不能回写为成功或失败经验。
+
 从目标项目根目录运行。用标准输入提交确切待保存的字节：
 
 ```sh
