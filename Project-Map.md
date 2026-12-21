@@ -1,8 +1,32 @@
 # 项目三维架构
 
-接手大项目时，先选一个想弄明白的问题。`$project-map` 可以从用户能看到的结果出发，带你沿入口、业务判断和数据读写找到关键代码。需要全貌时也可以在三维楼房里查看全部对象。Framework 同样识别 `/project-map`。
+在项目会话里输入 **`/project-map`** 即可直接创建单文件离线 HTML。点回复中的文件链接查看三维模型，或把文件复制到另一台电脑上打开。页面自带查看器、项目数据和搜索功能。
 
-## 快速开始
+## 直接创建项目地图
+
+```text
+/project-map
+/project-map html
+/project-map html --output docs/项目地图.html
+$project-map html 生成后打开
+```
+
+前两个命令等效。默认把当前项目的 `project-map.html` 存在 Codex 状态目录的 `software-development-framework/maps/<项目路径摘要>/direct/` 下，重复调用会刷新这份快照。带讲解的默认导出单独保留。用 `--output` 指定文件时，告诉 Codex 的相对路径从目标项目根目录算起。含空格的路径可以加引号。已有普通网页不会被覆盖。
+
+直接创建不需要准备 AI 解释文件。地图展示静态识别的包、API、句柄、类和表等，业务流程层留给有源码依据的讲解。此时「快速了解」列出可查对象。需要具体业务路线或包的项目用途时，可使用下方的讲解请求。
+
+### 从终端生成
+
+`MAP` 指向安装后的 `skills/project-map` 目录，`ROOT` 为项目根目录。另备 Python 3.10+ 和下文的解析依赖。带 `--output` 的脚本命令按终端当前目录解析相对输出路径。
+
+```sh
+python3 -B "$MAP/scripts/project_map.py" --project "$ROOT" html
+python3 -B "$MAP/scripts/project_map.py" --project "$ROOT" html --output "$ROOT/docs/项目地图.html" --open
+```
+
+在项目根目录执行 `python3 -B "$MAP/scripts/project_map.py"` 也可直接生成。成功时脚本会输出 HTML 的绝对路径。指定 `--open` 才会自动打开浏览器。原有的 `--notes`、`export`、`serve` 和只读检索命令继续可用。
+
+## 讲解、查询与预览
 
 ```text
 $project-map 我第一次接手这个项目。先告诉我它做什么，挑一条主流程和一条失败路径，生成带导读的离线网页。
@@ -18,7 +42,7 @@ $project-map no-save 追踪保存订单经过的 API、业务步骤、表和底�
 
 解析使用 Python 3.10 及以上和 [requirements-map.txt](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/blob/main/plugins/software-development-framework/skills/project-map/scripts/requirements-map.txt)。运行时使用 `packaging`，Python 3.10 读取 TOML 清单还需 `tomli`。查看离线网页无需 npm、数据库或模型密钥。
 
-默认导出到本机 Codex 状态目录，按项目根路径隔离。也可指定 HTML 输出位置。实时预览只监听本机，关闭服务后，可继续使用已导出的快照。`no-save` 只在回复中展示分析。
+实时预览只监听本机，关闭服务后，可继续使用已导出的快照。`no-save` 只在回复中展示分析。
 
 ## 在开发过程中使用地图
 
@@ -197,6 +221,6 @@ Python 分析覆盖可定位的静态导入和部分动态导入、常见清单�
 
 默认离线分析。需要查公开的间接依赖时，指定已确认公开的包名和精确版本。只以本地或指定版本元数据支持的关系为准。清单里出现的包不一定已安装或运行。
 
-源码变化会使相关旧解释失效。重新调用 `$project-map` 可让 Codex 核对新证据并补齐解释。单独执行扫描脚本只提取静态证据。导出的文件含项目结构、表定义和相对源码位置，分享前请检查。
+源码变化会使相关旧解释失效。可以要求 `$project-map` 核对新证据并更新讲解。单独执行扫描脚本只提取静态证据。导出的文件含项目结构、表定义和相对源码位置，分享前请检查。
 
 [返回首页](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Home)

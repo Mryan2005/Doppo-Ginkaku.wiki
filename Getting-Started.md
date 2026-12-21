@@ -28,6 +28,7 @@ codex plugin add software-development-framework@mryan2005-framework
 
 | 入口 | 交付 |
 | --- | --- |
+| [`/project-map`、`/project-map html`](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Project-Map) | 直接生成当前项目的离线 HTML 地图，返回文件链接。 |
 | `/init` | 核对项目规则、运行入口、测试及发布路径。 |
 | `/wish` | 澄清使用场景和验收条件。界面愿望可以先做低代码界面草案。 |
 | `/design`、`/design review` | 形成或评审详细设计，核对伪代码、目标语言骨架与验收案例。 |
