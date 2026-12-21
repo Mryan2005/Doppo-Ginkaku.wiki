@@ -9,7 +9,7 @@ codex plugin marketplace add Mryan2005/GPT-Skill-Software-Development-Framework 
 codex plugin add software-development-framework@mryan2005-framework
 ```
 
-`software-development-framework` 负责开发工作流，`agent-rules` 负责制定和维护项目 Agent 的规则。`theme-design` 设置项目主题，`project-map` 生成[项目三维架构](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Project-Map)。保存详细设计时需要 Python 3.10 或以上、Codex CLI 和可用的审查登录。SQL 检查还需要安装仓库声明的解析依赖。[安装与维护说明](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework#安装) · [审查前置条件](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Review-and-Agent-Rules)
+`software-development-framework` 负责开发工作流，`agent-rules` 负责制定和维护项目 Agent 的规则。`theme-design` 设置项目主题，`project-map` 生成[项目地图](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Project-Map)。保存详细设计时需要 Python 3.10 或以上、Codex CLI 和可用的审查登录。SQL 检查还需要安装仓库声明的解析依赖。[安装与维护说明](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework#安装) · [审查前置条件](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Review-and-Agent-Rules)
 
 ## 使用门槛
 
@@ -28,7 +28,7 @@ codex plugin add software-development-framework@mryan2005-framework
 
 | 入口 | 交付 |
 | --- | --- |
-| [`/project-map`、`/project-map html`](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Project-Map) | 直接生成当前项目的离线 HTML 地图，返回文件链接。 |
+| [`/project-map`、`/project-map 2d`](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Project-Map) | 生成 3D 或 2D 开场的离线 HTML 地图，打开后可随时切换。 |
 | `/init` | 核对项目规则、运行入口、测试及发布路径。 |
 | `/wish` | 澄清使用场景和验收条件。界面愿望可以先做低代码界面草案。 |
 | `/design`、`/design review` | 形成或评审详细设计，核对伪代码、目标语言骨架与验收案例。 |
