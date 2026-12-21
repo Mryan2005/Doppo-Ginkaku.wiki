@@ -2,6 +2,7 @@
 
 - [首页](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Home)
 - [快速开始](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Getting-Started)
+- [大型项目开发](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Large-Project-Workflow)
 - [三级自动开发](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Development-Modes)
 - [Framework Approvals](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Framework-Approvals)
 - [完成核验与准确率评估](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Verification-and-Evaluation)

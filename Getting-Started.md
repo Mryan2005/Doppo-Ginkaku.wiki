@@ -33,8 +33,8 @@ codex plugin add software-development-framework@mryan2005-framework
 | `/design`、`/design review` | 形成或评审详细设计，核对伪代码、目标语言骨架与验收案例。 |
 | `/approve <需求或设计>` | 按项目约定记录用户明确批准的范围和设计修订。 |
 | `/dev [模式] <任务>`、`/preview <功能>` | 省略模式时自动选择。预览只展示现有实现。 |
-| [`/verify`](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Verification-and-Evaluation) | 对照完整原始需求，检查实际行为、当前版本和必要评审，列出未完成项。 |
-| [`/eval`](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Verification-and-Evaluation) | 使用相同任务和评分用例，对照原生 Codex 比较需求和整题通过率。 |
+| [`/verify`](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Verification-and-Evaluation) | 从原始需求独立复测真实行为和受影响的旧功能，区分实际执行与回放。 |
+| [`/eval`](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Verification-and-Evaluation) | 做两组配对或四组多轮盲测，对比准确率、回归、返工和总 Token。 |
 | [`/merge`、`check`、`review`、`status`、`policy`](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Framework-Approvals) | 预检、独立审查、审批进度与获授权的合并。需要单独配置 GitHub App。 |
 | `/status`、`/resume` | 核对进度、验证依据、阻塞与下一步。 |
 | `/version`、`/version plan`、`/version goal` | 查阅或按明确指令调整版本规划和交付目标。 |

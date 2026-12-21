@@ -22,7 +22,7 @@ $project-map no-save 追踪保存订单经过的 API、业务步骤、表和底�
 
 ## 在开发过程中使用地图
 
-不用先打开网页。Framework 在各阶段按当前项目和任务抽取必要的证据。
+[大型项目开发](https://github.com/Mryan2005/GPT-Skill-Software-Development-Framework/wiki/Large-Project-Workflow)用词典收藏串起四个阶段。按任务提取证据，无需生成网页。允许保存时在项目外复用未变化的 Python 和 SQL 分析结果。只读和独立验收从当前源码重新提取。
 
 | 阶段 | 查看什么 |
 | --- | --- |
